@@ -2,6 +2,10 @@ version: 2
 updates:
   - package-ecosystem: swift
     directory: "/"
+    labels:
+      - dependencies
+      - swift_package_manager
+      - oblt-aw/ai/merge-ready
     schedule:
       interval: daily
     groups:
@@ -22,5 +26,10 @@ updates:
           - "version-update:semver-patch"
   - package-ecosystem: github-actions
     directory: "/"
+    labels:
+      - dependencies
+      - github_actions
+      - oblt-aw/ai/merge-ready
+    exclude-paths: [".github/workflows/trigger-*-aw-*.yml"]
     schedule:
       interval: daily
