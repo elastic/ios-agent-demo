@@ -5,7 +5,6 @@ updates:
     labels:
       - dependencies
       - swift_package_manager
-      - oblt-aw/ai/merge-ready
     schedule:
       interval: daily
     groups:
@@ -29,7 +28,6 @@ updates:
     labels:
       - dependencies
       - github_actions
-      - oblt-aw/ai/merge-ready
     exclude-paths: [".github/workflows/trigger-*-aw-*.yml"]
     schedule:
       interval: daily
