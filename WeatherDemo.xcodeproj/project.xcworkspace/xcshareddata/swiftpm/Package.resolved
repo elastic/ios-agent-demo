@@ -195,8 +195,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-nio-extras.git",
       "state" : {
-        "revision" : "4534b6f4cbe78fb0948613f9c141c7f2542e5664",
-        "version" : "1.35.4"
+        "revision" : "726ea3956915dc9fb46061b38142e00123ab5f9c",
+        "version" : "1.35.6"
       }
     },
     {
